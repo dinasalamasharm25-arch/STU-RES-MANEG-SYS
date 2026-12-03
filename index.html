@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Results Management</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h1 class="text-center mb-4">
+            Student Results Management
+        </h1>
+
+        <!-- Student Form -->
+        <div class="card p-4">
+
+            <h3 class="mb-3">Add New Student</h3>
+
+            <div class="mb-3">
+                <label class="form-label">Student Name</label>
+                <input type="text" id="studentName" class="form-control" placeholder="Enter student name">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Subject 1</label>
+                <input type="number" id="subject1" class="form-control" placeholder="Enter subject 1">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Subject 2</label>
+                <input type="number" id="subject2" class="form-control" placeholder="Enter subject 2">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Subject 3</label>
+                <input type="number" id="subject3" class="form-control" placeholder="Enter subject 3">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Attendance</label>
+                <input type="number" id="attendance" class="form-control">
+            </div>
+
+            <!-- Buttons -->
+            <button id="addStudent" class="btn btn-primary mb-2">
+                Add Student
+            </button>
+
+            <button id="mercyCommittee" class="btn btn-success">
+                Activate Mercy Committee
+            </button>
+
+        </div>
+
+        <!-- Error Messages -->
+        <div id="errorMessage" class="text-danger mt-3"></div>
+
+        <!-- Students List -->
+        <div class="mt-4">
+            <h3>Students List</h3>
+            <div id="studentsList"></div>
+        </div>
+
+        <!-- Final Report -->
+        <div class="mt-4 mb-5">
+            <h3>Final Report</h3>
+            <div id="finalReport"></div>
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,142 @@
+/* General Style */
+body {
+    background: linear-gradient(135deg, #111111, #292929);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px 0;
+}
+
+/* Main Title */
+h1 {
+    color: #e63946;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Form Card */
+.card {
+    background-color: #202020;
+    border: 1px solid #3a3a3a;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 8px 25px rgba(230, 57, 70, 0.12);
+}
+
+/* Labels */
+.form-label {
+    font-weight: bold;
+    color: #f1f1f1;
+    margin-bottom: 8px;
+}
+
+/* Inputs */
+.form-control {
+    border: 1px solid #555555;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: #303030;
+    color: white;
+    transition: 0.3s;
+}
+
+.form-control::placeholder {
+    color: #aaaaaa;
+}
+
+.form-control:focus {
+    border-color: #e63946;
+    box-shadow: 0 0 8px rgba(230, 57, 70, 0.3);
+    background-color: #383838;
+    color: white;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #b51f2b, #e63946);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #a4161a;
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #8f111b, #c92a36);
+    border: none;
+}
+
+.btn-success:hover {
+    background: #a4161a;
+    transform: translateY(-2px);
+}
+
+/* Section Titles */
+h3 {
+    color: #e63946;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Error Message */
+#errorMessage {
+    color: #ecd6d6;
+    font-weight: bold;
+}
+
+/* Students List */
+#studentsList {
+    background-color: #202020;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #3a3a3a;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Student Items */
+#studentsList .alert {
+    background-color: #303030;
+    border: 1px solid #a4161a !important;
+    border-radius: 12px;
+    color: #ffffff;
+    padding: 15px;
+}
+
+/* Final Report */
+#finalReport {
+    background-color: #202020;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #3a3a3a;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#finalReport .alert {
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #303030;
+    color: white;
+    border: 1px solid #e63946;
+}
+
+#finalReport h4 {
+    color: #ff4d5a;
+}
+
+#finalReport p,
+#finalReport li {
+    color: #f1f1f1;
+}
+#finaReport .alert-success{
+    background-color: #351719;
+    color:#ff6b73;
+    border:1px solid #e63946;
+}
